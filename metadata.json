@@ -1,0 +1,7 @@
+{
+  "name": "Copy of DecorIA – Diseña tu hogar con IA",
+  "description": "Sube una foto de una habitación, y nuestra IA generará tres propuestas de decoración en diferentes estilos. Refina los diseños con tus propias ideas para crear el espacio de tus sueños.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
